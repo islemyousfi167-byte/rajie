@@ -1,0 +1,70 @@
+:root {
+  --navy: #12325e;
+  --navy-deep: #0a2041;
+  --gold: #c9a04a;
+  --gold-soft: #f5ecd4;
+  --ink: #172033;
+  --muted: #5d6578;
+  --paper: #f4f6fa;
+  --card: #ffffff;
+  --line: #e3e7ef;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e7ecf5;
+    --muted: #a3aec4;
+    --paper: #0b1426;
+    --card: #13203a;
+    --line: #26365a;
+    --gold-soft: #3b3016;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.85;
+  font-size: 17px;
+}
+a { color: var(--gold); }
+header.hero {
+  background: linear-gradient(160deg, var(--navy-deep), var(--navy) 60%, #1b4377);
+  color: #fff;
+  text-align: center;
+  padding: 48px 16px 40px;
+}
+header.hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+header.hero h1 { font-size: 44px; margin: 14px 0 0; line-height: 1.2; }
+header.hero h1 small { display: block; font-size: 18px; color: var(--gold); letter-spacing: 1px; }
+header.hero p { color: #dfe7f5; margin: 10px auto 0; max-width: 560px; }
+nav.top { background: var(--navy-deep); text-align: center; padding: 10px 16px; }
+nav.top a { color: #e9ddb8; margin: 0 10px; text-decoration: none; font-weight: 700; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+section.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin: 16px 0;
+}
+h2 { color: var(--gold); font-size: 22px; margin: 0 0 8px; }
+h3 { font-size: 18px; margin: 18px 0 4px; }
+ul { padding-inline-start: 22px; margin: 6px 0; }
+.sadaqa { background: var(--gold-soft); border-color: transparent; text-align: center; }
+.sadaqa .dua { font-size: 19px; }
+.muted { color: var(--muted); font-size: 15px; }
+.en { direction: ltr; text-align: left; font-family: "Segoe UI", Roboto, Arial, sans-serif; }
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px 16px 40px; }
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  border-radius: 14px;
+  padding: 12px 22px;
+  margin-top: 8px;
+}
